@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Pedidos</title>
+    <link rel="stylesheet" href="./cadStyle.css">
+    <link rel="stylesheet" href="./form.css">
+</head>
+
+<body>
+    <section class="interface">
+        <form class="form">
+            <fieldset class="form-padding">
+                <legend class="form-title">
+                    <h2>Formulário de Pedidos Especiais</h2>
+                </legend>
+                <fieldset class="form-padding">
+                    <legend class="form-title">Dados do Cliente 📄</legend>
+                    <div class="aligned-form">
+                        <div class="form-field form-input">
+
+                            <label for="nome">Nome*</label>
+                            <input type="text" placeholder="Seu nome completo" id="nome" required>
+                        </div>
+
+                        <div class="form-field form-input">
+                            <label for="email">Email*</label>
+                            <input type="email" placeholder="email@gmail.com" id="email"
+                                title="Formato esperado: email@gmail.com" required>
+                        </div>
+
+                        <div class="form-field form-input">
+                            <label for="tel">Telefone*</label>
+                            <input type="tel" id="tel" name="telefone" placeholder="(xx) xxxxx-xxxx" required
+                                pattern=^(\d{2}\s*)?(\d{4}[\-.]?\d{4}|\d{5}[\-.]?\d{4})$
+                                title="Formato esperado: XX 9XXXX-XXXX ou XX XXXX-XXXX.">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-padding">
+                    <legend class="form-title">Detalhes do Pedido 📜</legend>
+                    <article class="form-radio-text">
+                        <div class="form-field">
+                            <fieldset class="form-padding">
+                                <legend class="form-title">Tipo de Produto 🥞</legend>
+                                <div class="form-field">
+                                    <div>
+                                        <input type="radio" name="item" id="bolo" checked>
+                                        <label for="bolo">Bolo</label>
+                                    </div>
+                                    <div>
+                                        <input type="radio" name="item" id="torta">
+                                        <label for="torta">Torta</label>
+                                    </div>
+                                    <div>
+                                        <input type="radio" name="item" id="salgados" checked>
+                                        <label for="salgados">Salgados</label>
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </div>
+                        <div class="form-field">
+                            <fieldset class="form-padding">
+                                <legend class="form-title">Tamanho 🍳</legend>
+                                <div class="form-field">
+                                    <div>
+                                        <input type="radio" name="tamanho" id="pequeno" checked>
+                                        <label for="pequeno">Pequeno</label>
+                                    </div>
+                                    <div>
+                                        <input type="radio" name="tamanho" id="medio">
+                                        <label for="medio">Médio</label>
+                                    </div>
+                                    <div>
+                                        <input type="radio" name="tamanho" id="grande" checked>
+                                        <label for="grande">Grande</label>
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </div>
+                    </article>
+
+                    <article class="form-radio-text">
+                        <div class="form-field">
+                            <fieldset class="form-padding">
+                                <legend class="form-title">Sabor/Recheio 🥣</legend>
+                                <div class="form-field">
+                                    <select id="sabor" name="sabor" required>
+                                        <option value="" disabled selected>-- Selecione* --</option>
+                                        <option value="chocolate">Chocolate</option>
+                                        <option value="morango">Morango</option>
+                                        <option value="baunilha">Baunilha</option>
+                                        <option value="cenoura">Cenoura</option>
+                                        <option value="Frango">Frango</option>
+                                        <option value="queijo">Queijo</option>
+                                        <option value="bauru">Bauru</option>
+                                    </select>
+                                </div>
+                            </fieldset>
+                        </div>
+                        <div class="form-field">
+                            <fieldset class="form-padding">
+                                <legend class="form-title">Data de Entrega 📅</legend>
+                                <div class="form-field">
+                                    <div>
+                                        <label for="data">Data*</label>
+                                        <input type="date" name="data" id="data" required>
+                                    </div>
+                                </div>
+                            </fieldset>
+                        </div>
+                    </article>
+
+
+                    <fieldset class="form-padding">
+                        <legend class="form-title">Informações Adicionais 📄</legend>
+
+                        <div class="form-field">
+                            <label for="observacao">Observações Especiais:</label>
+                            <textarea name="observacao" id="observacao" placeholder="Deixe sua mensagem"></textarea>
+                        </div>
+
+                        <div>
+                            <label for="orcamento">Orçamento Disponível: R$</label>
+                            <input type="number" name="orcamento" id="orcamento">
+                        </div>
+
+                    </fieldset>
+
+                    <button class="form-btn" type="submit">Enviar</button>
+                </fieldset>
+            </fieldset>
+        </form>
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Contato</title>
+    <link rel="stylesheet" href="./cadStyle.css">
+    <link rel="stylesheet" href="./form.css">
+</head>
+
+<body>
+    <section class="interface">
+        <form class="form">
+            <fieldset class="form-padding">
+                <legend class="form-title">
+                    <h2>Formulário de Contato</h2>
+                </legend>
+                <fieldset class="form-padding">
+                    <legend class="form-title">Dados de Contato ✉️</legend>
+                    <div class="aligned-form">
+                        <div class="form-field form-input">
+                            <label for="nome">Nome*</label>
+                            <input type="text" placeholder="Seu nome" id="nome" required>
+                        </div>
+                        <div class="form-field form-input">
+                            <label for="email">Email*</label>
+                            <input type="email" placeholder="email@gmail.com" id="email"
+                                title="Formato esperado: emai@gmail.com" required>
+                        </div>
+                        <div class="form-field form-input">
+                            <label for="tel">Telefone</label>
+                            <input type="tel" id="tel" name="telefone" placeholder="(xx) xxxxx-xxxx" required
+                                pattern="^(\d{2}\s*)?(\d{4}[\-.]?\d{4}|\d{5}[\-.]?\d{4})$"
+                                title="Formato esperado: XX 9XXXX-XXXX ou XX XXXX-XXXX.">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-padding">
+                    <legend class="form-title">Assunto 💬</legend>
+
+                    <article class="form-radio-text">
+
+                        <div class="form-field">
+                            <select id="assunto" required>
+                                <option value="" disabled selected>-- Selecione* --</option>
+                                <option value="informacao">Informações gerais </option>
+                                <option value="reclamacao">Reclamação</option>
+                                <option value="sugestao">Sugestão</option>
+                                <option value="elogio">Elogio</option>
+                                <option value="pedido">Pedido especial</option>
+                                <option value="outros">Outros</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="mensagem">Mensagem*</label>
+                            <textarea name="mensagem" id="mensagem" minlength="10" placeholder="Deixe sua mensagem"
+                                required></textarea>
+                        </div>
+                    </article>
+
+                    <button class="form-btn" type="submit">Enviar</button>
+
+                </fieldset>
+            </fieldset>
+        </form>
+    </section>
+</body>
+
+</html>

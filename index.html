@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Delícias & Cia</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho principal com nome e slogan -->
+    <section class="container-header">
+        <header>
+            <!-- Área de logo e menu principal (a ser estilizada com CSS) -->
+            <!-- <div class="logo">
+                <h1>Padaria Caieirense</h1>
+            </div> -->
+            <img src="./images/logo/logo2.png" alt="logo da pararia uma cesta cheia de pães e atras um forno a linha">
+            <button id="openMenu">&#9776;</button>
+            <nav id="menu">
+                <button id="closeMenu">X</button>
+                <a href="./form/cadastro.html" target="_blank">Cadastro</a>
+                <a href="./form/contato.html" target="_blank">Contato</a>
+                <a href="./form/feedback.html" target="_blank">Feedback</a>
+                <a href="./form/pedidos.html" target="_blank">Pedidos</a>
+            </nav>
+        </header>
+    </section>
+
+    <div class="grid-container">
+
+        <section class="hero" id="hero-area">
+             <div class="hero-image-container">
+                <div class="hero-image-placeholder" id="carrossel-track">
+                    <div class="carrossel-item">
+                        <img src="./img/hero.png" alt="">
+                    </div>
+                    <div class="carrossel-item">
+                        <img src="https://lirp.cdn-website.com/33406c6e/dms3rep/multi/opt/2shutterstock_619313720-1-640w.jpg"
+                            alt="">
+                    </div>
+                    <div class="carrossel-item">
+                        <img src="https://lirp.cdn-website.com/33406c6e/dms3rep/multi/opt/P%C3%A3es-com-ingredientes-regionais-640w.jpg"
+                            alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1>Pão Quentinho Todo Dia</h1>
+                <p>Tradição e sabor que aquecem o coração desde 1980.</p>
+                <a href="#produtos-area" class="cta-button">Ver Produtos</a>
+            </div>
+        </section>
+
+        <aside class="sidebar" id="sidebar-area">
+            <h3>Categorias</h3>
+            <ul class="sidebar-list">
+                <li><a href="#">Pães</a></li>
+                <li><a href="#">Bolos</a></li>
+                <li><a href="#">Doces</a></li>
+                <li><a href="#">Salgados</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <!-- seção história -->
+
+            <section class="historia-area" id="historia-area">
+                <h2>📖 A História da Padaria Caieirense </h2>
+
+                <div class="historia-content">
+                    <!-- Seção contando um pouco da história da padaria -->
+                    <p class="paragraph">A Padaria Caieirense nasceu no coração do centro de Caieiras em 1980, fruto do
+                        sonho e da paixão pela panificação da família Silva. Com um forno a lenha humilde e uma vitrine
+                        modesta, a padaria rapidamente se tornou um ponto de encontro essencial, onde o aroma
+                        inconfundível do pão fresquinho atraía moradores de todas as partes desde as primeiras horas da
+                        manhã, oferecendo o sustento para quem ia trabalhar. Mais do que vender pães e doces, a família
+                        Silva dedicava-se a construir uma comunidade, tratando cada cliente como parte de sua própria
+                        casa e mantendo a tradição das receitas artesanais. Quatro décadas depois, a Padaria Caieirense
+                        mantém viva a essência de seus primeiros dias, investindo em modernização sem jamais abrir mão
+                        da qualidade e do atendimento carinhoso que a tornaram querida. O que começou como uma pequena
+                        loja familiar hoje é um ícone na cidade, que se orgulha de servir as mesmas receitas de pão
+                        francês, sonho e bolo de fubá que conquistaram a primeira geração de clientes. A história da
+                        Padaria Caieirense é a história de Caieiras, com sabor de tradição e futuro.</p>
+                    <!-- Artigo com vídeo institucional ou promocional -->
+                    <article>
+                        <video controls height="360">
+                            <source src="./videos/video-promocional.mp4" type="video/mp4">
+                            Seu navegador não suporta a reprodução deste vídeo.
+                        </video>
+                    </article>
+                </div>
+            </section>
+            <!-- -------------------------- -->
+            <section class="produtos-galeria" id="produtos-area">
+                <h2>Nossos Produtos</h2>
+                <div class="galeria-grid">
+                    <div class="produto-card">
+                        <div class="produto-img-placeholder">
+                            <img src="./img/pao-frances.png" alt="">
+                        </div>
+                        <div class="card-content-flex">
+                            <h3>Pão Francês</h3>
+                            <p>Crosta crocante, miolo macio.</p>
+                            <span class="preco">R$ 5,00</span>
+                        </div>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-img-placeholder">
+                            <img src="./img/Bolo-de-Chocolate.png" alt="">
+                        </div>
+                        <div class="card-content-flex">
+                            <h3>Bolo de Chocolate</h3>
+                            <p>O mais vendido!</p>
+                            <span class="preco">R$ 45,00</span>
+                        </div>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-img-placeholder">
+                            <img src="./img/sonho.png" alt="imagem de sonho de creme">
+                        </div>
+                        <div class="card-content-flex">
+                            <h3>Sonho de Creme</h3>
+                            <p>Doce e irresistível.</p>
+                            <span class="preco">R$ 7,50</span>
+                        </div>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-img-placeholder">
+                            <img src="./img/pão-integral.png" alt="">
+                        </div>
+                        <div class="card-content-flex">
+                            <h3>Pão Integral</h3>
+                            <p>Saudável e saboroso.</p>
+                            <span class="preco">R$ 8,00</span>
+                        </div>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-img-placeholder">
+                            <img src="./img/torta_de_morango.png" alt="">
+                        </div>
+                        <div class="card-content-flex">
+                            <h3>Torta de Morango</h3>
+                            <p>Leve e refrescante.</p>
+                            <span class="preco">R$ 60,00</span>
+                        </div>
+                    </div>
+                    <div class="produto-card">
+                        <div class="produto-img-placeholder">
+                            <img src="./img/croissant.png" alt="imagem de croissant">
+                        </div>
+                        <div class="card-content-flex">
+                            <h3>Croissant</h3>
+                            <p>Manteiga e folhado.</p>
+                            <span class="preco">R$ 9,00</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="depoimentos-secao" id="depoimentos-area">
+                <h2>O que dizem sobre nós</h2>
+                <div class="depoimentos-flex">
+                    <div class="depoimento-card">
+                        <p>"O melhor pão da cidade! Sempre fresquinho."</p>
+                        <span class="autor">- Ana Lúcia</span>
+                    </div>
+                    <div class="depoimento-card">
+                        <p>"Os bolos são maravilhosos, atendimento nota 10."</p>
+                        <span class="autor">- Pedro Ramos</span>
+                    </div>
+                    <div class="depoimento-card">
+                        <p>"Adoro a variedade e a qualidade!"</p>
+                        <span class="autor">- Maria Clara</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="blog-secao">
+                <h2>Nosso Blog</h2>
+                <div class="blog-grid">
+                    <article class="blog-post">
+                        <h3>Dicas para fazer pão em casa</h3>
+                        <p>Um resumo do post sobre pães caseiros...</p>
+                        <div class="post-meta-flex">
+                            <span>15/10/2025</span>
+                            <span>|</span>
+                            <span>Panificação</span>
+                        </div>
+                    </article>
+                    <article class="blog-post">
+                        <h3>Tendências de Confeitaria 2026</h3>
+                        <p>Um resumo sobre as novidades do mercado...</p>
+                        <div class="post-meta-flex">
+                            <span>10/10/2025</span>
+                            <span>|</span>
+                            <span>Confeitaria</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="contato-secao" id="contato-area">
+                <h2>Fale Conosco</h2>
+                <div class="contato-grid">
+                    <div class="contato-info">
+                        <h3>Endereço</h3>
+                        <p>Rua Campos Sales, 420 Centro</p>
+                        <h3>Telefone</h3>
+                        <p>(11) 4444-1988</p>
+                    </div>
+                    <form class="contato-form-flex">
+                        <input type="text" placeholder="Seu Nome" required>
+                        <input type="email" placeholder="Seu Email" required>
+                        <textarea placeholder="Sua Mensagem" required></textarea>
+                        <button type="submit" class="cta-button">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+        <sectio class="container-footer">
+            <div class="footer-col">
+                <h4>Padaria</h4>
+                <p>Qualidade e Tradição</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li><a href="#">Privacidade</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Redes Sociais</h4>
+                <div class="social-links-flex">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                </div>
+            </div>
+        </sectio>
+    </footer>
+<script src="./js/mobileMenu.js"></script>
+<script src="./js/carrossel.js"></script>
+</body>
+
+</html>

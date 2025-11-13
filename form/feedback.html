@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Feedback</title>
+    <link rel="stylesheet" href="./cadStyle.css">
+    <link rel="stylesheet" href="./form.css">
+</head>
+
+<body>
+    <section class="interface">
+        <form class="form">
+            <fieldset class="form-padding">
+                <legend class="form-title">
+                    <h2>Formulário de Feedback</h2>
+                </legend>
+                <fieldset class="form-padding">
+                    <legend class="form-title">Dados do Cliente 📰</legend>
+                    <div class="aligned-form">
+                        <div class="form-field  form-input">
+                            <label for="nome">Nome</label>
+                            <input type="text" placeholder="Nome completo (opcional)" id="nome">
+                        </div>
+
+                        <div class="form-field form-input">
+                            <label for="email">Email</label>
+                            <input type="email" placeholder="email@gmail.com (opcional)"
+                                title="Formato esperado: email@gmail.com" id="email">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-padding">
+                    <legend class="form-title">Produto/Serviço 🍞</legend>
+                    <select name="produtos" id="produtos" required>
+                        <option value="" disabled selected>-- Selecione* --</option>
+                        <option value="paes">Pães tradicionais</option>
+                        <option value="doces">Doces e bolos</option>
+                        <option value="salgados">Salgados</option>
+                        <option value="atendimento">Atendimento</option>
+                        <option value="ambiente">Ambiente</option>
+                        <option value="precos">Preços</option>
+                    </select>
+                    
+                    <fieldset class="form-padding">
+                        <legend class="form-title">Avaliação 📈</legend>
+                        <article class="form-radio-text">
+                            <div class="form-field">
+                                <div><input type="radio" id="exelente" name="avaliacao" required>
+                                    <label for="exelente">Excelente</label>
+                                </div>
+                                <div><input type="radio" id="bom" name="avaliacao">
+                                    <label for="bom">Bom</label>
+                                </div>
+                                <div><input type="radio" id="regular" name="avaliacao">
+                                    <label for="regular">Regular</label>
+                                </div>
+                                <div><input type="radio" id="ruim" name="avaliacao">
+                                    <label for="ruim">Ruim</label>
+                                </div>
+                            </div>
+                            <div class="form-field">
+                                <label for="comentario">Deixe seu comentário</label>
+                                <textarea name="comentario" id="comentario" minlength="10"
+                                    placeholder="Deixe sua mensagem"></textarea>
+                            </div>
+                        </article>
+                    </fieldset>
+
+                    <fieldset class="form-padding">
+                        <legend class="form-title">Permissões ✔</legend>
+                        <article>
+                            <div>
+                                <input type="checkbox" id="recomendacao">
+                                <label for="recomendacao">Eu recomendaria para meus amigos.</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="publicacao">
+                                <label for="publicacao">Autorizo a publicação do meu depoimento.</label>
+                            </div>
+                        </article>
+                    </fieldset>
+                </fieldset>
+                <button class="form-btn" type="submit">Enviar</button>
+            </fieldset>
+        </form>
+    </section>
+</body>
+
+</html>

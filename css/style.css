@@ -1,0 +1,612 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@font-face {
+    font-family: 'FontLogo';
+    src: url('../font/bubblegum-sans-regular.otf');
+}
+
+/* @font-face {
+    font-family: 'FontText';
+    src: url('..//font/ARIALI.woff');
+} */
+
+:root {
+    --color-primary: #F5F5DC;
+    --color-secondary: #2F1B14;
+    --cor-link-hover: #FF8C00;
+    --cor-Secundaria_t_alpha: #2f1b1483;
+
+    --cor-Primaria_t: #8B4513;
+    --cor-Primaria_alpha: #8b45132a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    color: var(--color-secondary);
+    user-select: none;
+    background: var(--color-primary);
+
+}
+
+.interface,
+header,
+.container-footer {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.interface {
+    position: relative;
+    min-height: 100vh;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+p {
+    font-size: clamp(0.4rem, calc(0.3vw + 0.4rem), 0.8rem);
+    /* font-size: 0.7rem; */
+    letter-spacing: 1px;
+    hyphens: auto;
+}
+
+p.paragraph {
+    text-indent: 20px;
+    text-align: justify;
+    margin: 20px 0;
+    line-height: 2;
+}
+
+
+h1 {
+    color: var(--color-primary);
+    font-size: clamp(0.9rem, calc(1vw + 1.5rem), 3rem);
+}
+
+.headerh2 {
+    font-size: clamp(0.7rem, calc(0.4vw + 0.6rem), 1.1rem);
+    font-family: 'FontLogo', sans-serif;
+    letter-spacing: 1.1px;
+    margin: 15px 20px;
+    background: var(--cor-Primaria_alpha);
+    color: var(--color-secondary);
+    padding: 2px 0;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+h3 {
+    font-size: clamp(0.5rem, calc(0.2vw + 0.4rem), 0.7rem);
+    padding-top: 20px;
+    text-indent: 20px;
+    letter-spacing: 1px;
+    color: var(--cor-Secundaria_t_alpha);
+
+}
+
+.sombraElemento {
+    box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* ***********************header********************************** */
+.container-header {
+    width: 100vw;
+    background: var(--color-secondary);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0;
+    height: 7rem;
+    border-bottom: 1px solid #606060;
+    position: relative;
+}
+
+header img {
+    position: absolute;
+    width: 150px;
+    right: 10px;
+    margin-top: 170px;
+}
+
+div.logo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* margin-left: 20px; */
+    font-family: 'FontLogo', sans-serif;
+}
+
+/* --------------------------------------- */
+#menu {
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    text-align: center;
+    align-items: baseline;
+    list-style: none;
+}
+
+#menu a {
+    display: block;
+    text-decoration: none;
+    padding: 5px 0;
+    color: var(--color-primary);
+    margin-left: 5px;
+    width: 120px;
+    /* transition: all 0.9s; */
+    font-size: clamp(0.5rem, calc(0.4vw + 0.4rem), 0.7rem);
+}
+
+#menu a:hover {
+    background: var(--color-secondary);
+    text-decoration: underline;
+    color: var(--color-primary);
+}
+
+#openMenu,
+#closeMenu {
+    color: var(--color-primary);
+    border: none;
+    background: none;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 0 5px;
+    cursor: pointer;
+    display: none;
+}
+
+
+/******* Conteúdo principal do site ****** */
+.section_historia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    gap: 10px;
+    padding: 0 20px;
+}
+
+div.historia {
+    width: 60%;
+}
+
+.section_historia article {
+    text-align: center;
+    padding-top: 20px;
+    width: 40%;
+    position: relative;
+}
+
+.section_historia article video {
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* <!-- ================== SEÇÃO PRODUTOS ================== --> */
+.produtos {
+    display: flex;
+    gap: 10px;
+    padding: 0 20px;
+}
+
+#lista-produtos {
+    width: 50%;
+}
+
+#lista-produtos h3.produtos-h3 {
+    background: var(--cor-Secundaria_t_alpha);
+    color: var(--color-primary);
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.7);
+}
+
+#lista-produtos h3.produtos-h3:first-child {
+    margin-top: 50px;
+}
+
+#lista-produtos ul {
+    margin-top: 10px;
+    padding: 10px 20px;
+    font-size: clamp(0.7rem, calc(0.5vw + 0.6rem), 0.9rem);
+}
+
+#lista-produtos ul li {
+    padding: 2px;
+    font-size: clamp(0.4rem, calc(0.3vw + 0.4rem), 0.8rem);
+}
+
+ul#galeria-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    width: 600px;
+    margin: 0 auto;
+    padding: 40px;
+    overflow: hidden;
+    list-style: none;
+    justify-content: center;
+}
+
+ul#galeria-produtos li {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    background-color: var(--color-primary);
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s ease-in;
+}
+
+ul#galeria-produtos li span {
+    opacity: 0;
+    color: var(--color-primary);
+    text-shadow: 01px 1px 1px var(--color-secondary);
+    background-color: rgba(0, 0, 0, 0.3);
+    font-size: 0.7rem;
+    line-height: 360px;
+    padding: 5px;
+    transition: opacity 0.8s ease;
+}
+
+ul#galeria-produtos li:hover,
+ul#img li:hover {
+    transform: scale(1.5);
+}
+
+ul#galeria-produtos li:hover span,
+ul#img li:hover span {
+    opacity: 1;
+}
+
+ul#galeria-produtos li#foto01 {
+    background: url('../images/produtos/bolo-de-cenoura.png') no-repeat;
+}
+
+ul#galeria-produtos li#foto02 {
+    background: url('../images/produtos/croissant.png') no-repeat;
+}
+
+ul#galeria-produtos li#foto03 {
+    background: url('../images/produtos/dunts.png') no-repeat;
+}
+
+ul#galeria-produtos li#foto04 {
+    background: url('../images/produtos/estufa02.png') no-repeat;
+}
+
+ul#galeria-produtos li#foto05 {
+    background: url('../images/produtos/focaccia.png') no-repeat;
+}
+
+ul#galeria-produtos li#foto06 {
+    background: url('../images/produtos/sonho.png') no-repeat;
+}
+
+ul#galeria-produtos li#foto01,
+ul#galeria-produtos li#foto02,
+ul#galeria-produtos li#foto03,
+ul#galeria-produtos li#foto04,
+ul#galeria-produtos li#foto05,
+ul#galeria-produtos li#foto06 {
+    background-position: 50% 50%;
+    background-size: 500px;
+    transition: all 1s ease;
+
+}
+
+ul#galeria-produtos li#foto01:hover,
+ul#galeria-produtos li#foto02:hover,
+ul#galeria-produtos li#foto03:hover,
+ul#galeria-produtos li#foto04:hover,
+ul#galeria-produtos li#foto05:hover,
+ul#galeria-produtos li#foto06:hover {
+    background-position: 0px 0px;
+    background-size: 300px 200px;
+    z-index: 100;
+}
+
+/* ***********************section cardápio*********************** */
+
+table#tabelaPreco {
+    border-spacing: 0px;
+    margin: 40px 0px;
+    padding: 0 20px;
+    font-size: clamp(0.4rem, calc(0.3vw + 0.4rem), 0.8rem);
+    /* box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.8); */
+}
+
+table#tabelaPreco thead th,
+table#tabelaHorario thead th {
+    background-color: var(--cor-Primaria_alpha);
+}
+
+th,
+td {
+    border: 1px solid var(--color-secondary);
+    padding: 5px 10px;
+
+}
+
+table#tabelaPreco td.ce {
+    background-color: var(--color-secondary);
+    text-align: right;
+    color: var(--color-primary);
+    vertical-align: top;
+    padding: 10px;
+    width: 150px;
+}
+
+table#tabelaPreco td.bdBottom {
+    border-bottom-color: var(--color-primary);
+}
+
+table#tabelaPreco td.cd {
+    text-align: left;
+}
+
+/* ***********************section endereço e horário de funcionamento*********************** */
+
+article#endereco {
+    display: flex;
+    justify-content: space-between;
+    /* margin: 20px 0px; */
+}
+
+div.horario {
+    padding: 20px 0;
+}
+
+article#endereco div#address {
+    width: 50%;
+    padding: 20px 20px;
+    align-content: center;
+}
+
+article#endereco address {
+    padding: 0 20px;
+}
+
+
+div.horario {
+    width: 50%;
+    text-align: center;
+}
+
+div.horario h3 {
+    padding-bottom: 10px;
+}
+
+table#tabelaHorario {
+    border-spacing: 0;
+    margin: 0 auto;
+    /* width: 100%; */
+}
+
+td.celDia {
+    width: 200px;
+    text-align: right;
+}
+
+td.celHora {
+    width: 200px;
+    text-align: left;
+}
+
+/******************* contato ******************* */
+article#contato {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+article#contato p {
+    text-align: center;
+    padding-top: 5px;
+
+}
+
+article#contato ul {
+    list-style: none;
+    padding-bottom: 10px;
+}
+
+/******************* diferencial****************** */
+div#diferencial {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+div#diferencial #diferencial-txt {
+    width: 45%;
+    padding: 0 20px;
+}
+
+div#diferencial ol {
+    list-style: none;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    font-size: clamp(0.4rem, calc(0.3vw + 0.4rem), 0.8rem);
+}
+
+div#diferencial ol li {
+    padding: 5px 0;
+}
+
+article#video {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 25px;
+    width: 50%;
+    gap: 10px;
+}
+
+article#video video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/*************** galeria de fotos ******************/
+ul#img {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+    overflow: hidden;
+    list-style: none;
+    justify-content: center;
+    /* background-color: red; */
+}
+
+ul#img li {
+    width: 200px;
+    height: 200px;
+    margin: 10px;
+    background-color: var(--color-primary);
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s ease-in;
+}
+
+ul#img li span {
+    opacity: 0;
+    color: var(--color-primary);
+    text-shadow: 01px 1px 1px var(--color-secondary);
+    background-color: rgba(0, 0, 0, 0.3);
+    font-size: 0.7rem;
+    line-height: 360px;
+    padding: 5px;
+    transition: opacity 0.8s ease;
+}
+
+ul#img li#foto01 {
+    background: url('../images/ambiente/fachada.png') no-repeat;
+}
+
+ul#img li#foto02 {
+    background: url('../images/ambiente/mesas.png') no-repeat;
+}
+
+ul#img li#foto03 {
+    background: url('../images/ambiente/balcao.png') no-repeat;
+}
+
+ul#img li#foto04 {
+    background: url('../images/ambiente/cozinha.png') no-repeat;
+}
+
+ul#img li#foto05 {
+    background: url('../images/ambiente/balcao.jpg') no-repeat;
+}
+
+ul#img li#foto06 {
+    background: url('../images/ambiente/café-mesa.png') no-repeat;
+}
+
+ul#img li#foto07 {
+    background: url('../images/ambiente/bread.png') no-repeat;
+}
+
+ul#img li#foto08 {
+    background: url('../images/ambiente/mesa2.png') no-repeat;
+}
+
+ul#img li#foto01,
+ul#img li#foto02,
+ul#img li#foto03,
+ul#img li#foto04,
+ul#img li#foto05,
+ul#img li#foto06,
+ul#img li#foto07,
+ul#img li#foto08 {
+    background-position: 50% 50%;
+    background-size: 500px;
+    transition: all 1s ease;
+}
+
+ul#img li#foto01:hover,
+ul#img li#foto02:hover,
+ul#img li#foto03:hover,
+ul#img li#foto04:hover,
+ul#img li#foto05:hover,
+ul#img li#foto06:hover,
+ul#img li#foto07:hover,
+ul#img li#foto08:hover {
+    background-position: 0px 0px;
+    background-size: 200px 200px;
+    z-index: 100;
+}
+
+div.horario {
+    font-size: clamp(0.4rem, calc(0.3vw + 0.4rem), 0.8rem);
+}
+
+/* ************ footer ******************** */
+footer {
+    display: flex;
+    justify-content: center;
+    height: 160px;
+    background: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+article.container-footer {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.7rem;
+
+}
+
+.container-footer p,
+.container-footer span {
+    font-size: 0.6rem;
+}
+
+div.address-footer {
+    margin-bottom: 10px;
+}
+
+div.address-footer p:first-child {
+    padding: 5px 0;
+
+}
+
+div.address-footer>span:not(:last-child) {
+    border-right: 1px solid var(--cor-link-hover);
+    padding-right: 5px;
+}
+
+article.container-footer p:last-child {
+    border-top: 1px solid var(--color-primary);
+    padding-top: 10px;
+}
+
+article.container-footer>h2 {
+    display: block;
+    width: 100%;
+    font-size: 0.7rem;
+    margin-bottom: 10px;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--color-primary);
+}
+
+article.container-footer span>span {
+    color: var(--cor-link-hover);
+}
+
+article.container-footer p span {
+    color: var(--cor-link-hover);
+}

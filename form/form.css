@@ -1,0 +1,138 @@
+@import url("./style.css");
+
+
+.form {
+    margin: 0 auto;
+    padding: 20px 0;
+    width: 50%;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    box-shadow: 0px 0px 8px rgba(255, 140, 0, 0.5);
+}
+ span.span-bold{
+    font-weight: bold;
+ }
+/* Estilização básica para fieldset */
+.form-padding {
+    padding: 10px;
+    border: 1px solid var(--cor-Texto);
+    margin: 10px 0;
+}
+
+/* Estilização do legend (título do fieldset) */
+.form-title {
+    font-family: 'FontLogo', sans-serif;
+    font-size: 1em;
+    letter-spacing: 1.1px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-field {
+    margin-bottom: 15px;
+    /* Espaço entre os campos */
+    display: flex;
+    /* Define o contêiner como flexível */
+    flex-direction: column;
+    /* Por padrão, label e input um abaixo do outro */
+    min-width: 200px;
+    min-height: 25px;
+}
+
+/* campos nome, email, telefone */
+.aligned-form {
+    /* Usa CSS Grid para criar o layout de colunas */
+    display: grid;
+
+    /* * Define as colunas: 
+     * 100px para a coluna do label (largura fixa)
+     * 1fr para a coluna do input (ocupa o restante do espaço)
+     */
+    grid-template-columns: 70px 1fr;
+    /* Largura fixa do label e restante para o input */
+
+    /* Espaçamento entre as linhas e colunas */
+    gap: 15px 10px;
+
+    /* Largura total do formulário (opcional) */
+    width: 450px;
+}
+
+
+.form-input {
+    /* Garante que o conteúdo (label/input) fique dentro da sua célula do grid */
+    display: contents;
+}
+
+.aligned-form label {
+    /* Opcional: Alinha o texto do label à direita para ficar próximo do input */
+    text-align: left;
+    /* Garante que o texto fique centralizado verticalmente com o input */
+    align-self: center;
+}
+
+/* 4. Definir o Comprimento do Input */
+.aligned-form input {
+    /* Define que o input deve ocupar a largura total da sua célula (1fr) */
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-field input[type="text"],
+.form-field input[type="email"],
+.form-field input[type="tel"],
+.form-field input[type="date"] {
+    padding: 5px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    flex-grow: 1;
+    width: auto;
+}
+
+.aligned-form div.input-date {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+
+}
+
+.form-radio-text {
+    display: flex;
+    justify-content: space-between;
+}
+
+div.form-field textarea {
+    /* margin-top: -20px; */
+    /* 1. Definir um tamanho fixo */
+    width: 200px;
+    height: 70px;
+    overflow: auto;
+    resize: none;
+}
+
+/* ================================ */
+button.form-btn {
+    color: var(--cor-background);
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    background-color: var(--cor-Texto);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: background 0.5s;
+}
+
+button.form-btn:hover {
+    Background: var(--cor-link-hover);
+    color: var(--cor-Texto);
+
+}
+button.form-btn:active {
+    transform: translateY(2px);
+}

@@ -1,0 +1,659 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@font-face {
+    font-family: 'FontLogo';
+    src: url('../font/bubblegum-sans-regular.otf');
+}
+
+:root {
+    --cor-primaria: #2F1B14;
+    --cor-secundaria: #f5f5dc;
+    --cor-acento: #654321;
+    --cor-texto: #2F1B14;
+    --cor-fundo-claro: #fffaf0;
+    --gap-padrao: 20px;
+    --cor-link-hover: #ff8c00;
+    --cor-badges-new: #2A9C01;
+
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo-claro);
+}
+
+/* ------------------------------------------- */
+/* HEADER - Flexbox */
+/* ------------------------------------------- */
+.container-header {
+    display: flex;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    position: sticky;
+    top: 0;
+    min-height: 9rem;
+    z-index: 1000;;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    color: var(--cor-fundo-claro);
+    height: 9rem;
+    position: relative;
+    z-index: 100;
+    /* background-color: red; */
+}
+
+header img {
+    /* position: absolute; */
+    width: 140px;
+    height: 140px;
+    margin-left: 30px;
+    /* right: 10px; */
+    /* margin-top: 7rem; */
+    z-index: 99;
+}
+
+.logo,
+#menu {
+    display: flex;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+}
+
+div.logo {
+
+    font-size: 1em;
+    letter-spacing: 2px;
+    margin-left: 20px;
+    font-family: 'FontLogo', sans-serif;
+    /* background-color: #2A9C01; */
+}
+
+#menu {
+    justify-content: flex-end;
+    text-align: right;
+    /* align-items: baseline; */
+    margin-right: 20px;
+    padding: 10px;
+    gap: 10px;
+    /* background-color: blue; */
+}
+
+#menu a {
+    /* display: block; */
+    text-decoration: none;
+    padding: 5px 0;
+    color: var(--cor-fundo-claro);
+    margin-left: 5px;
+    font-size: clamp(0.5rem, calc(0.6vw + 0.6rem), 0.8rem);
+}
+
+#menu a:hover {
+    background: var(--color-secondary);
+    text-decoration: underline;
+    color: var(--color-primary);
+}
+
+#openMenu,
+#closeMenu {
+    color: var(--color-primary);
+    border: none;
+    background: none;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 0 5px;
+    cursor: pointer;
+    display: none;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--cor-acento);
+    color: var(--cor-fundo-claro);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.cta-button:hover {
+    background-color: var(--cor-texto);
+    color: var(--cor-link-hover);
+}
+
+/* ------------------------------------------- */
+/* GRID CONTAINER PRINCIPAL */
+/* ------------------------------------------- */
+.grid-container {
+    display: grid;
+    /* Implementar grid container para o layout principal da página */
+    /* Definir grid-template-columns e grid-template-rows */
+    grid-template-columns: 1fr 4fr;
+    /* Desktop: Sidebar e Main */
+    grid-template-rows: auto auto auto 1fr auto auto auto;
+    /* hero, produtos, resto */
+    /* Criar grid areas nomeadas para diferentes seções */
+    grid-template-areas:
+        "hero-area hero-area"
+        "historia-area historia-area"
+        "sidebar-area produtos-area"
+        "sidebar-area depoimentos-area"
+        "sidebar-area blog-area"
+        "sidebar-area contato-area";
+    gap: var(--gap-padrao);
+    /* Adicionar gaps entre os grid items */
+    padding: var(--gap-padrao);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ------------------------------------------- */
+/* SEÇÕES - Grid e Alinhamentos */
+/* ------------------------------------------- */
+
+/* Seção Hero - Grid Assimétrico */
+.hero {
+    grid-area: hero-area;
+    display: grid;
+    /* Criar layout assimétrico para a seção hero */
+    grid-template-columns: 2fr 1fr;
+    gap: var(--gap-padrao);
+    background-color: var(--cor-secundaria);
+    padding: var(--gap-padrao);
+    border-radius: 8px;
+    text-align: center;
+    /* Posicionar elementos usando grid-column e grid-row (implícito) */
+}
+.hero-image-container {
+    width: 100%;
+    max-height: 250px;
+    overflow: hidden;
+    position: relative;
+    background-color: var(--cor-acento);
+}
+
+
+.hero-image-placeholder {
+    display: flex;
+     width: auto;
+    height: 100%;
+    justify-content: flex-start;
+    align-items: center;
+    color: var(--cor-fundo-claro);
+    font-weight: bold;
+    transition: transform 0.5s ease;
+    background-color: var(--cor-acento);
+    max-height: 250px;
+}
+.carrossel-item {
+    flex-basis: 100%;
+    flex-shrink: 0;
+    
+}
+
+.carrossel-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+}
+
+
+
+.hero-image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    align-items: center;
+    padding: 0 10px;
+}
+
+.hero-content h1 {
+    font-size: 1.5rem;
+    padding-bottom: 10px;
+}
+
+.hero-content p {
+    padding: 10px 30px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* ------------------------------------------- */
+/* SEÇÃO HISTÓRIA
+/* ------------------------------------------- */
+.historia-area {
+    grid-area: historia-area;
+    background-color: var(--cor-secundaria);
+    /* Exemplo de estilo */
+    color: var(--cor-texto);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    min-height: calc(100vh - 378.39px);
+    /* font-size: 1em; */
+}
+
+.historia-content {
+    display: flex;
+    /* background-color: gold; */
+    gap: 20px;
+}
+
+p.paragraph {
+    text-indent: 20px;
+    text-align: justify;
+    line-height: 2;
+}
+
+/* ---------------------------------------------------------- */
+
+/* Sidebar Flexível */
+.sidebar {
+    grid-area: sidebar-area;
+    background-color: var(--cor-fundo-claro);
+    padding: var(--gap-padrao);
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    /* Implementar sidebar flexível que se ajusta à altura (implícito com Grid) */
+}
+
+.sidebar-list {
+    list-style: none;
+    padding-top: 10px;
+}
+
+.sidebar-list li {
+    padding: 5px 0;
+    border-bottom: 1px dotted #ccc;
+}
+
+.sidebar-list li a {
+    text-decoration: none;
+    color: var(--cor-primaria);
+}
+
+.sidebar-list li:hover a,
+.footer-col ul li:hover a {
+    color: var(--cor-link-hover);
+}
+
+.main-content {
+    /* Ocupa as áreas de produtos, depoimentos, blog e contato no layout Grid */
+    display: contents;
+    /* Permite que os filhos se posicionem diretamente no grid principal */
+}
+
+
+
+/* ------------------------------------------- */
+/* GALERIA DE PRODUTOS - Grid e Flexbox */
+/* ------------------------------------------- */
+.produtos-galeria {
+    grid-area: produtos-area;
+    padding: var(--gap-padrao) 0;
+    scroll-margin-top: 69px;
+}
+
+.galeria-grid {
+    display: grid;
+    /* Implementar galeria de produtos com auto-fit e minmax() */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--gap-padrao);
+    margin-top: var(--gap-padrao);
+    /* Estruturar galeria de produtos em grade */
+}
+
+.produto-card {
+    background-color: white;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 10px;
+    display: grid;
+    /* Criar cards de produtos com Grid externo */
+    grid-template-rows: 150px auto;
+}
+
+.produto-img-placeholder {
+    background-color: #f0f0f0;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.produto-img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card-content-flex {
+    display: flex;
+    flex-direction: column;
+    /* Implementar cards de produtos com flex para alinhamento interno */
+    align-items: flex-start;
+}
+
+.card-content-flex h3 {
+    margin: 5px 0;
+}
+
+.preco {
+    align-self: flex-end;
+    margin-top: auto;
+    font-weight: bold;
+    color: var(--cor-primaria);
+}
+
+/* ------------------------------------------- */
+/* DEPOIMENTOS - Flexbox */
+/* ------------------------------------------- */
+.depoimentos-secao {
+    grid-area: depoimentos-area;
+    padding: var(--gap-padrao) 0;
+}
+
+.depoimentos-flex {
+    display: flex;
+    /* Desenvolver seção de depoimentos com flex-wrap */
+    flex-wrap: wrap;
+    gap: var(--gap-padrao);
+    margin-top: var(--gap-padrao);
+    /* Adicionar seção de depoimentos com cards flexíveis */
+    justify-content: center;
+}
+
+.depoimento-card {
+    background-color: var(--cor-fundo-claro);
+    border: 1px solid var(--cor-acento);
+    border-left: 5px solid var(--cor-acento);
+    padding: 15px;
+    border-radius: 5px;
+    flex: 1 1 250px;
+    /* Flexível, mas com largura mínima de 250px */
+    min-height: 120px;
+}
+
+.autor {
+    display: block;
+    text-align: right;
+    font-style: italic;
+    margin-top: 10px;
+    color: var(--cor-primaria);
+}
+
+/* ------------------------------------------- */
+/* BLOG - Grid e Flexbox */
+/* ------------------------------------------- */
+.blog-secao {
+    grid-area: blog-area;
+    padding: var(--gap-padrao) 0;
+}
+
+.blog-grid {
+    display: grid;
+    /* Criar layout de blog com Grid para posts */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--gap-padrao);
+    margin-top: var(--gap-padrao);
+}
+
+.blog-post {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: white;
+}
+
+.post-meta-flex {
+    display: flex;
+    /* Flex para metadados */
+    gap: 10px;
+    font-size: 0.8em;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* ------------------------------------------- */
+/* CONTATO - Grid e Flexbox */
+/* ------------------------------------------- */
+.contato-secao {
+    grid-area: contato-area;
+    padding-top: var(--gap-padrao) 0;
+}
+
+.contato-grid {
+    display: grid;
+    /* Implementar seção de contato com Grid para áreas */
+    grid-template-columns: 1fr 2fr;
+    gap: var(--gap-padrao);
+    margin-top: var(--gap-padrao);
+    background-color: var(--cor-secundaria);
+    padding: var(--gap-padrao);
+    border-radius: 8px;
+}
+
+.contato-form-flex {
+    display: flex;
+    flex-direction: column;
+    /* Flex para o formulário */
+    gap: 10px;
+}
+
+.contato-form-flex input,
+.contato-form-flex textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contato-form-flex textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ------------------------------------------- */
+/* FOOTER - Flexbox */
+/* ------------------------------------------- */
+.container-footer {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    color: white;
+    padding: var(--gap-padrao);
+    display: flex;
+    /* Criar rodapé com layout em colunas flexíveis */
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--gap-padrao);
+}
+
+.footer {
+    background-color: var(--cor-primaria);
+}
+
+.footer-col {
+    flex: 1 1 200px;
+    text-align: center;
+    /* Colunas flexíveis com largura mínima de 200px */
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-links-flex {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.social-links-flex a {
+    color: var(--cor-link-hover);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ------------------------------------------- */
+/* MEDIA QUERIES - Responsividade */
+/* ------------------------------------------- */
+
+/* Breakpoint 1: Telas médias (Tablets em paisagem) */
+@media (max-width: 900px) {
+
+    /* Implementar media queries para adaptar grid-template-columns */
+    .grid-container {
+        /* A sidebar muda para a linha de cima, ocupando a largura total */
+        grid-template-columns: 1fr;
+        /* Ajustar o grid-template-rows para a nova disposição */
+        grid-template-areas:
+            "hero-area"
+            "historia-area"
+            "sidebar-area"
+            "produtos-area"
+            "depoimentos-area"
+            "blog-area"
+            "contato-area";
+    }
+
+    /* A seção Hero volta para um layout de coluna */
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-content {
+        align-items: center;
+    }
+
+    .contato-grid {
+        /* Na seção de contato, as áreas de informação e formulário também ficam em coluna */
+        grid-template-columns: 1fr;
+    }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+}
+
+/* Breakpoint 2: Telas pequenas (Mobile) */
+@media (max-width: 681px) {
+
+    #openMenu,
+    #closeMenu {
+        display: block;
+        z-index: 1000;
+    }
+
+    #openMenu {
+        margin-left: auto;
+    }
+
+    #closeMenu {
+        position: fixed;
+        top: 40px;
+        right: 4px;
+    }
+
+    #menu {
+        flex-direction: column;
+        position: fixed;
+        align-items: center;
+        /* justify-content: flex-start; */
+        width: 100%;
+        background-color: var(--cor-primaria);
+        align-items: center;
+        margin: 0;
+        top: 9rem;
+        z-index: 100;
+        height: auto;
+        gap: 0;
+        right: -100vw;
+        opacity: 0;
+        visibility: hidden;
+        transition: right 0.3s ease-in-out,
+            opacity 0.3s ease-in-out,
+            visibility 0s 0.3s;
+
+    }
+
+    #menu.menu-active {
+        right: 0;
+        opacity: 1;
+        visibility: visible;
+        transition: right 0.3s ease-in-out,
+            opacity 0.3s ease-in-out,
+            visibility 0s 0s;
+    }
+     #menu a {
+        line-height: 40px;
+        width: 100%;
+        margin: 0;
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    #menu>:nth-child(2) {
+        border-top: 1px solid var(--cor-secundaria);
+    }
+
+    #menu a:nth-child(n + 2):nth-child(-n + 4) {
+        border-bottom: 1px solid var(--cor-secundaria);
+    }
+
+    #menu a:hover {
+        background: rgba(0, 0, 0, 0.2);
+        color: var(--cor-link-hover);
+    }
+
+    #menu a:hover a {
+        color: var(--cor-link-hover);
+        box-shadow: none;
+    }
+
+    .depoimentos-flex {
+        /* Os cards de depoimento ocupam a largura total */
+        flex-direction: column;
+    }
+
+    /* O footer também muda para uma coluna mais organizada no mobile */
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-col {
+        flex: 1 1 100%;
+        margin-bottom: 10px;
+    }
+}
